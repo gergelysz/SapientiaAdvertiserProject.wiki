@@ -1,0 +1,1 @@
+## A hírdetések törlése és elrejtése
