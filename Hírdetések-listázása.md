@@ -11,5 +11,8 @@ Miután átalakítottuk a számunkra megfelelő típussá, tesztelnünk kell, ho
 * **-2** törölt hírdetést jelent. Ezt a hírdetést senki se láthatja, ezeket a hírdetéseket nem tudja visszahozni egy felhasználó sem.
 * **-3** jelentett hírdetés. Ezeket sem láthatja senki, ameddig a jelentés elbírálása meg nem történik.
 
+![listazas](https://user-images.githubusercontent.com/40886833/51037960-79054680-15ba-11e9-8710-7970ce811a0f.png)
+A képen látható a listához adás algoritmusa.
+
  
 
