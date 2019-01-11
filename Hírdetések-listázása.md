@@ -1,5 +1,5 @@
 ## Hírdetések listázása
-
+### Algoritmus
 A hírdetések listázása funkciónalitást a HomeFragment nevezetű fragmentben kezdjük. Lekérdjük az adatbázisban levő összes documents-et az Ads collection-ból. Ezeken a lekért hírdetéseken végig megyünk és a számunkra megfelelőket betesszük egy listába. Ezt a listát adsList-nek nevezzük. 
 Az adatbázisból lekért elemek jelenleg még _DocumentSnapshot_ típusúak. Előszőr átalakítjuk _Ad típussá_. Az _Ad_ típus egy általunk létrehozott típus, amelyet a következő képet láthatunk.
 ![adclass](https://user-images.githubusercontent.com/40886833/51037365-abae3f80-15b8-11e9-92d4-77b59cadc35c.png). 
@@ -13,6 +13,9 @@ Miután átalakítottuk a számunkra megfelelő típussá, tesztelnünk kell, ho
 
 ![listazas](https://user-images.githubusercontent.com/40886833/51037960-79054680-15ba-11e9-8710-7970ce811a0f.png)
 A képen látható a listához adás algoritmusa.
+
+### Megjelenítés
+A következő képen látható a hírdetések listázásának a kinézete.
 
  
 
