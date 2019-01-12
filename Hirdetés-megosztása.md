@@ -1,0 +1,1 @@
+A hirdetéseket meg tudjuk osztani a Facebookon. Ehhez az alapértelmezett Android Intent-et használtuk. Ha le van töltve a Facebook aplikációnk a telefonunkra, akkor automatikus oda lép be, ha nincs, kivétel váltódik ki és olyankor a browser-en keresztül éri el a Facebookot.
