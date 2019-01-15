@@ -3,4 +3,4 @@ Az adatok kilistázása csak akkor történik meg, ha előzőleg volt megadva é
 A profilképre kattintva új profilképet lehet választani a fotógalériából, a floppy ikonra kattintva elmenteni ezeket.
 A jobb felső sarokban levő "turn off" gombbal a felhasználó kijelentkezhet a fiókjából. 
 
-![](https://github.com/gergelysz/SapientiaAdvertiserProject/issues/3#issue-399336943)
+https://github.com/gergelysz/SapientiaAdvertiserProject/issues/3#issue-399336943
