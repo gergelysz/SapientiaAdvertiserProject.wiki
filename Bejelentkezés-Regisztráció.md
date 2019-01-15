@@ -1,1 +1,2 @@
-Kiegeszites
+# Bejelentkezés
+Bejelentkezéskor mindig szükséges a telefonszám megadása az sms ellenőzéshez, ekkor az alkalmazás leellenőrzi, hogy szerepel-e az adatbázisban az adott telefonszám, ha nem, értesíti a felhasználót, hogy regisztrálnia kell, ellenkező esetben a Firebase Phone Authentication implementációja egy kódot küld sms-ben, amit majd a felhasználónak be kell írni
